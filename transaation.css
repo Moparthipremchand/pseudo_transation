@@ -1,0 +1,151 @@
+.containerhtml {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.alignitems {
+    margin-bottom: 0px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.box {
+    /* background-color: #A9A9A9; */
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all;
+    transition-duration: 1s;
+    transition-delay: 1s;
+    transition-timing-function: ease;
+    margin: 10px;
+
+
+}
+
+.box:hover {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+
+}
+
+.box:hover h1 {
+    display: none;
+}
+
+.box11:hover {
+    background-image: url("https://images.hdqwalls.com/wallpapers/one-night-minimal-12k-q0.jpg");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+.box22:hover {
+    background-image: url("https://i.ytimg.com/vi/xNyIzQgsV_Y/maxresdefault.jpg");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+.box33:hover {
+    background-image: url("https://wallpapers.com/images/hd/12k-mountain-landscape-art-1n9zy1iwtg5xus8j.jpg");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+.box44:hover {
+    background-image: url("https://4kwallpapers.com/images/wallpapers/tron-ares-7680x4320-24181.jpg");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+.box55:hover {
+    background-image: url("https://cdn.globalcarsbrands.com/wp-content/uploads/2023/05/fastest-cars-in-the-world.jpg");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+.box66:hover {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSaknHWPfeLe69DDejtUinJnapsdwJJ5Utw&s");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+.box77:hover {
+    background-image: url("https://cdn.wallpapersafari.com/59/6/W2bNl6.jpg");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+.box88:hover {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRudVQFjXmeB56JmMWLHBVe1MUYPlhdpXukZ5hyMahezVVAKozPCZzv8f07aBbncpM_5nQ&usqp=CAU");
+    height: 100vh;
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+}
+
+
+
+/* optional */
+
+.box11 {
+    box-shadow: 0 10px 20px rgba(255, 0, 0, 0.5);
+}
+
+.box22 {
+    box-shadow: 0 10px 20px rgba(0, 255, 0, 0.5)
+}
+
+.box33 {
+    box-shadow: 0 10px 20px rgba(0, 0, 255, 0.5);
+}
+
+.box44 {
+    box-shadow: 0 10px 20px rgba(255, 255, 0, 0.5);
+}
+
+.box55 {
+    box-shadow: 0 10px 20px rgba(255, 165, 0, 0.5);
+}
+
+.box66 {
+    box-shadow: 0 10px 20px rgba(128, 0, 128, 0.5);
+}
+
+.box77 {
+    box-shadow: 0 10px 20px rgba(0, 255, 255, 0.5);
+}
+
+.box77 {
+    box-shadow: 0 10px 20px rgba(255, 192, 203, 0.5);
+}
+
+.content {
+    position: relative;
+    color: rgb(70, 57, 57);
+    text-align: center;
+    place-items: center;
+    top: 40%;
+    font-size: 3rem;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}

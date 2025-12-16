@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Background</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    /* Fullscreen video background */
+    .video-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      pointer-events: none; /* Prevent clicks on the video */
+    }
+
+    /* Foreground content */
+    .content {
+      position: relative;
+      color: white;
+      text-align: center;
+      top: 40%;
+      font-size: 3rem;
+      text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <!-- YouTube video as background -->
+  <iframe
+    class="video-bg"
+    src="https://www.youtube.com/embed/LcF6ut-1M94?si=qiZ01TCO5UXkIJAr&autoplay=1&mute=1&loop=1&playlist=LcF6ut-1M94&controls=0&showinfo=0&modestbranding=1"
+    frameborder="0"
+    allow="autoplay; fullscreen"
+  ></iframe>
+
+  <div class="content">
+    <h1>Hiiii 👋</h1>
+  </div>
+  <a class="content" href="./transaation.html">click her to see transection page</a>
+</body>
+</html>
+
+
+
